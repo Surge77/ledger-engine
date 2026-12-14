@@ -84,7 +84,7 @@
             <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
             <!-- 2.6.x is the line for Spring Boot 3.3 (Spring 6.1). 2.7.0+ requires
                  Spring 6.2 / Boot 3.4 (references LiteWebJarsResourceResolver). -->
-            <version>2.6.0</version>
+            <version>3.2.1</version>
         </dependency>
 
         <!-- In-JVM Kafka broker: lets the publish path and W3C trace propagation be
